@@ -6,7 +6,7 @@ The wiki section of the G-String repository is where you'll find the help you ne
 ## Video tutorials
 ## Sampler files
 ## Bibliography
-#Acknowledgements
+# Acknowledgements
 Thanks to:
 * McMaster University
 * These user/testers
