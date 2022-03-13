@@ -3,7 +3,7 @@
 * [G_String: First setup](https://youtu.be/Bm2Dz4zhpdY), demonstrates how to get G_String started. 
 # Sampler files
 * [Sample control file for analysis](https://github.com/Papa-26/G-String_Legacy/blob/main/ctl_Intro.txt), the experimental design is described in the COMMENT section.
-* [Sample data file for analysis](https://github.com/Papa-26/G-String_Legacy/blob/main/data_Intro.csv) for the design in the above control file.
+* [Sample data file for analysis](Papa-26/G-String_Legacy/blob/main/data_Intro.csv) for the design in the above control file.
 * [Sample result file](https://github.com/Papa-26/G-String_Legacy/blob/main/results_Intro.txt) that you should match, if you did everything correctly.
 * [Sample simulation control file](https://github.com/Papa-26/G-String_Legacy/blob/main/ctl_Sim_Intro.txt) that generated the synthetic data file above.
 # User manuals
