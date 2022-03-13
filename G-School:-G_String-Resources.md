@@ -2,6 +2,7 @@
 * [Introduction to G-Theory](https://www.youtube.com/watch?v=uLMrHCTP65Q), introduces novices to Generalizability Analysis with G_String, explains some of the concepts, all without advanced statistics.
 * [G_String: First setup](https://youtu.be/Bm2Dz4zhpdY), demonstrates how to get G_String started. 
 # Sampler files
+These files allow you to do G_String dry runs, and show you how to format input files. But you really don't have to design the control files by hand; the graphical user interface will lend you a hand.
 * [Sample control file for analysis](/Papa-26/G-String_Legacy/blob/main/ctl_Intro.txt), the experimental design is described in the COMMENT section.
 * [Sample data file for analysis](/Papa-26/G-String_Legacy/blob/main/data_Intro.csv) for the design in the above control file.
 * [Sample result file](/Papa-26/G-String_Legacy/blob/main/results_Intro.txt) that you should match, if you did everything correctly.
@@ -10,3 +11,9 @@
 * [G_String V manual](/Papa-26/G-String_Legacy/blob/main/Manual.pdf) for current release.
 * Generalizability theory for the perplexed: A practical introduction and guide: AMEE Guide No. 68 Academic article ([https://doi.org/10.3109/0142159X.2012.703791](https://www.tandfonline.com/doi/abs/10.3109/0142159X.2012.703791?journalCode=imte20))
 # Bibliography
+- Brennan, R.L. Generalizability Theory. New York, Springer, 2003. (The “bible” of G theory.
+- Cronbach, L.J., Gleser, G.C., Nanda, H., & Rajaratnam, N. (1972). The dependability of behavioral measurements: Theory of generalizability for scores and profiles. New York: John Wiley.
+- Shavelson, P., Webb, N. Generalizability Theory: A Primer. Thousand Oaks CA, SAGE, 1991.
+- Streiner, D.L., Norman, G.R. Health Measurement Scales: A practical Guide to their Development and Use. (4th ed.) Oxford, OUP, 2008.
+- Bloch R., Norman G. Generalizability theory for the perplexed: a practical introduction and guide: AMEE Guide No. 68. Med Teach. 2012;34(11):960-92
+- Wikipedia: Generalizability Theory.
