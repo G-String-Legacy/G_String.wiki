@@ -2,13 +2,11 @@
 * [Introduction to G-Theory](https://www.youtube.com/watch?v=uLMrHCTP65Q), introduces novices to Generalizability Analysis with G_String, explains some of the concepts, all without advanced statistics.
 * [G_String: First setup](https://youtu.be/Bm2Dz4zhpdY), demonstrates how to get G_String started. 
 # Sampler files
-Upload your sampler files to the repo and then link to them here. Add one sentence here to explain what the sampler files are for.
-* control file
+* [Control file for analysis](https://github.com/Papa-26/G-String_Legacy/blob/main/ctl_Intro.txt)
 * simulation control file
 * data file
 * result file
 # User manuals
-* G_String VI manual (? is there one for this specific version?)
 * [G_String V manual](https://healthsci.mcmaster.ca/docs/librariesprovider15/default-document-library/g-string-v5-user-manual.pdf?sfvrsn=9c6f7395_2) (change link once you've uploaded a copy of this here to your documentation library)
 * Generalizability theory for the perplexed: A practical introduction and guide: AMEE Guide No. 68 Academic article ([https://doi.org/10.3109/0142159X.2012.703791](https://www.tandfonline.com/doi/abs/10.3109/0142159X.2012.703791?journalCode=imte20))
 # Bibliography
