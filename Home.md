@@ -6,8 +6,8 @@ Need some advice? Try the [Discussions](https://github.com/Papa-26/gsvi_root/dis
 
 # Acknowledgements
 Thanks to:
+
 * McMaster University
-* These user/testers
 * Robert Brennan
 * Geoff Norman
-* etc.
+* . . . . . .
