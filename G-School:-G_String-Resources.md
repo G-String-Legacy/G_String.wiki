@@ -7,6 +7,6 @@
 * [Sample result file](/Papa-26/G-String_Legacy/blob/main/results_Intro.txt) that you should match, if you did everything correctly.
 * [Sample simulation control file](/Papa-26/G-String_Legacy/blob/main/ctl_Sim_Intro.txt) that generated the synthetic data file above.
 # User manuals
-* [G_String V manual](https://healthsci.mcmaster.ca/docs/librariesprovider15/default-document-library/g-string-v5-user-manual.pdf?sfvrsn=9c6f7395_2) (change link once you've uploaded a copy of this here to your documentation library)
+* [G_String V manual](/Papa-26/G-String_Legacy/blob/main/Manual.pdf) for current release.
 * Generalizability theory for the perplexed: A practical introduction and guide: AMEE Guide No. 68 Academic article ([https://doi.org/10.3109/0142159X.2012.703791](https://www.tandfonline.com/doi/abs/10.3109/0142159X.2012.703791?journalCode=imte20))
 # Bibliography
