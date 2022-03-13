@@ -1,6 +1,6 @@
 # Video tutorials
-* [Introduction to G-Theory](https://www.youtube.com/watch?v=uLMrHCTP65Q)
-* [G_String: First setup](https://youtu.be/Bm2Dz4zhpdY). 
+* [Introduction to G-Theory](https://www.youtube.com/watch?v=uLMrHCTP65Q), introduces novices to Generalizability Analysis with G_String, explains some of the concepts, all without advanced statistics.
+* [G_String: First setup](https://youtu.be/Bm2Dz4zhpdY), , demonstrates how to get G_String started. 
 # Sampler files
 Upload your sampler files to the repo and then link to them here. Add one sentence here to explain what the sampler files are for.
 * control file
