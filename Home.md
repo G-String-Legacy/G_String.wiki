@@ -10,4 +10,4 @@ Thanks to:
 * McMaster University
 * Robert Brennan
 * Geoff Norman
-* . . . . . .
+* Bas Peters
