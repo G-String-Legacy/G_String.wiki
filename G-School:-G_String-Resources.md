@@ -8,7 +8,7 @@ These files allow you to do G_String dry runs, and show you how to format input 
 * [Sample result file](/Papa-26/G-String_Legacy/blob/main/results_Intro.txt) that you should match, if you did everything correctly.
 * [Sample simulation control file](/Papa-26/G-String_Legacy/blob/main/ctl_Sim_Intro.txt) that generated the synthetic data file above.
 # User manuals
-* [G_String V manual](https://github.com/G-String-Legacy/G_String/tree/master/Support/Manual.md) for current release.
+* [G_String V manual](https://github.com/G-String-Legacy/G_String/tree/master/Support/Manual.pdf) for current release.
 * Generalizability theory for the perplexed: A practical introduction and guide: AMEE Guide No. 68 Academic article ([https://doi.org/10.3109/0142159X.2012.703791](https://www.tandfonline.com/doi/abs/10.3109/0142159X.2012.703791?journalCode=imte20))
 # Bibliography
 - Brennan, R.L. Generalizability Theory. New York, Springer, 2003. (The “bible” of G theory.
