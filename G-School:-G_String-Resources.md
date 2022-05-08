@@ -16,5 +16,5 @@ These files allow you to do G_String dry runs, and show you how to format input 
 - Shavelson, P., Webb, N. Generalizability Theory: A Primer. Thousand Oaks CA, SAGE, 1991.
 - Streiner, D.L., Norman, G.R. Health Measurement Scales: A practical Guide to their Development and Use. (4th ed.) Oxford, OUP, 2008.
 - Bloch R., Norman G. Generalizability theory for the perplexed: a practical introduction and guide: AMEE Guide No. 68. Med Teach. 2012;34(11):960-92
-- Andersen S.A.W., Nayahangan L.J., Park Y.S., Konge L. Use of Generalizability Theory for Exploring Reliability of and Sources of Variance in Assessment of Technical Skills: A Systematic Review and Meta-Analysis. Acad Med, Vol. 96/11 2021. ([https://doi.org/10.1097/ACM.0000000000004150](doi: 10.1097/ACM.0000000000004150))
+- Andersen S.A.W., Nayahangan L.J., Park Y.S., Konge L. Use of Generalizability Theory for Exploring Reliability of and Sources of Variance in Assessment of Technical Skills: A Systematic Review and Meta-Analysis. Acad Med, Vol. 96/11 2021. doi: [doi: 10.1097/ACM.0000000000004150](https://doi.org/doi: 10.1097/ACM.0000000000004150).
 - Wikipedia: Generalizability Theory.
