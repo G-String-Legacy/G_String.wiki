@@ -11,7 +11,7 @@ These files allow you to do G_String dry runs, and show you how to format input 
 * [G_String V manual](../blob/main/Support/Manual.pdf) for current release.
 * Generalizability theory for the perplexed: A practical introduction and guide: AMEE Guide No. 68 Academic article ([https://doi.org/10.3109/0142159X.2012.703791](https://doi.org/10.3109/0142159X.2012.703791)). Note: if your institution does not have a subscription to the Taylor & Francis journal database, this article can be purchased direcly from the [AMEE web store](https://amee.org/shop/publications/amee-guides) for 5 British Pounds.
 # Bibliography
-- Brennan, R.L. Generalizability Theory. New York, Springer, 2003. (The “bible” of G theory.
+- Brennan, R.L. Generalizability Theory. New York, Springer, 2003. (The “bible” of G theory).
 - Cronbach, L.J., Gleser, G.C., Nanda, H., & Rajaratnam, N. (1972). The dependability of behavioral measurements: Theory of generalizability for scores and profiles. New York: John Wiley.
 - Shavelson, P., Webb, N. Generalizability Theory: A Primer. Thousand Oaks CA, SAGE, 1991.
 - Streiner, D.L., Norman, G.R. Health Measurement Scales: A practical Guide to their Development and Use. (4th ed.) Oxford, OUP, 2008.
