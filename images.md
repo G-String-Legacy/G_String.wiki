@@ -1,1 +1,0 @@
-![.](https://github.com/G-String-Legacy/G_String/blob/main/svg/78zZhCsGJg.svg)
