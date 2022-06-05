@@ -15,7 +15,6 @@ from subjects of interest to a set of stimuli such as statements on a questionna
 
 The variability can be expressed mathematically as a variance, which generalizability analysis subdivides into a variance component attributable to the subjects and variance components associated with various errors associated with the measurement process.
 
-
 ![.](img/intro_2a.png)
 
 The individual aspects of the measurement design are customarily referred to as '_facets_'. The facet corresponding to the subjects under investigation is referred to as '_facet of differentiation_', the other aspects are called '_facets of generalization_'. If the facet of differentiation is nested in some other facet (for example, students within classrooms) the nesting facet (classroom) is called a '_facet of stratification_'.
