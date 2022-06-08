@@ -8,4 +8,5 @@ The launch of this Github site introduces a new phase, which includes sharing G_
 
 # CNBC video on 'Open Source' #
 added in [Open Source](../vault/Open_Source.md):
+
 [![youTube](img/WatchThis.png)](https://www.youtube.com/watch?v=SpeDK1TPbew)
