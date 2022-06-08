@@ -7,6 +7,6 @@ The launch of this Github site introduces a new phase, which includes sharing G_
 * See full explanation with screen captures: [Windows_Bug.pdf file (English)](https://www.papaworx.com/G-School/img/Windows_Bug.pdf)
 
 # CNBC video on 'Open Source' #
-added in [Open Source](../vault/Open_Source.md):
+added in [Open Source](../blob/main/vault/Open_Source.md):
 
 [![youTube](img/WatchThis.png)](https://www.youtube.com/watch?v=SpeDK1TPbew)
