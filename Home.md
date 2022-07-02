@@ -1,5 +1,5 @@
 # About
-The wiki section of the G_String repository is where you'll find the [resources](Learning Aids.md) you need to make the most of G_String as well as news. The [news](News) page may occasionally link to the repository's change log to point to significant bug fixes or G_String code improvements.
+The wiki section of the G_String repository is where you'll find the [resources](Learning-Aids) you need to make the most of G_String as well as news. The [news](News) page may occasionally link to the repository's change log to point to significant bug fixes or G_String code improvements.
 
 # Discussions
 Need some advice? Try the [Discussion](https://github.com/Papa-26/gsvi_root/discussions) boards. Introduce yourself and pose questions to the user community.
