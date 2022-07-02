@@ -15,4 +15,4 @@ Thanks to:
 # Download
 The G_String_Legacy [software](https://github.com/G-String-Legacy/G_String/releases/download/v2.06/GS_L.jar) and its [manual](https://github.com/G-String-Legacy/G_String/blob/main/Support/Manual.pdf) are available for download from GitHub.
 
-Before the program can be used, it needs to be properly installed depending on the operating system of the machine it has to run on. [Detailed instructions are found here.](https://github.com/G-String-Legacy/G_String/blob/main/Support/get_G_String.md)
+Before the program can be used, it needs to be properly installed depending on the operating system of the machine it has to run on. [Detailed instructions are found here](https://github.com/G-String-Legacy/G_String/blob/main/Support/get_G_String.md) - or watch this [small tutorial on YouTube](https://youtu.be/Bm2Dz4zhpdY).
