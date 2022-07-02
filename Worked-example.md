@@ -1,0 +1,16 @@
+#Illustrative example
+In the following we run G_String through an actual study, courtesy of Bao Quoc Le, MD, MSc from The Center for Advanced Training in Clinical Simulation (ATCS), University of Medicine and Pharmacy at Ho Chi Minh City, Vietnam.
+
+A class of 99 medical students was divided into 12 groups. Six groups each were tested over two days. On each day 2 instructors rated the students of three
+groups each. Each student had to complete 40 items, each rated on a pass/fail scale.
+
+#User Interface: Analysis
+The basic user interface of G_String stays constant during use.
+
+Use the menu bar at the top of the G_String application window to select the desired operation.
+
+All information relevant to the actual operations are shown in the central panel. Throughout G analysis or data synthesis the user is guided step by step. Context-specific help is available via the Help option on the menu bar.
+
+The bottom bar enables users to step through the operation. 
+
+Besides providing access to context specific help, the Help menu also leads to background information, the manual for urGenova, as well as some administrative data relating to G_String and urGENOVA.
