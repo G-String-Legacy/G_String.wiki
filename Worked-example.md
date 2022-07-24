@@ -14,3 +14,5 @@ All information relevant to the actual operations are shown in the central panel
 The bottom bar enables users to step through the operation. 
 
 Besides providing access to context specific help, the Help menu also leads to background information, the manual for urGenova, as well as some administrative data relating to G_String and urGENOVA.
+
+![Bao 1](img/Bao_1.PNG)
