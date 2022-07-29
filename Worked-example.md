@@ -21,3 +21,8 @@ There are two ways to start a G Analysis. Usually one chooses the â€˜Start newâ€
 
 **Step 1**, one enters a suitable title for the project as an aid in identifying the data later. For illustration purposes we are using actual data provided by Dr. Bao Quoc Le with his kind permission.
 > ![Bao worked example screenshot 4](img/Bao_4.PNG)
+
+**Step 2** allows the addition of descriptive text, which contributes context information to assist the interpretation of results.
+Note: None of the lines in this descriptive text field may begin with one of the reserved text field may begin with one of the reserved
+keywords: *GSTUDY*, *COMMENT*, *OPTIONS*, *EFFECT*, *FORMAT*, *ANCHORS*, or *VARIANCES*.
+> ![Bao worked example screenshot 5](img/Bao_5.PNG)
