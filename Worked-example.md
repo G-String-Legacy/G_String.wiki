@@ -36,3 +36,6 @@ In **step 4**, the facets of generalization are entered, including their designa
 
 In *step 5* the facets have to be arranged in the same order as they appear in the data file. In this case, since ‘Student’ is nested in ‘Group’, the letter ‘s’ must be grabbed and moved down to ‘g’. The asterisk indicating ‘change of line’ stays with ‘s’; otherwise one needs to click on the label where the line changes.
 > ![Bao worked example screenshot 8](img/Bao_8.PNG)
+
+Now that the order of facets is correct, corresponding to the order of the data file, and each student’s scores appear on a separate line.
+> ![Bao worked example screenshot 9](img/Bao_9.PNG)
