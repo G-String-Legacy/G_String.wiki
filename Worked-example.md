@@ -27,6 +27,12 @@ Note: None of the lines in this descriptive text field may begin with one of the
 keywords: *GSTUDY*, *COMMENT*, *OPTIONS*, *EFFECT*, *FORMAT*, *ANCHORS*, or *VARIANCES*.
 > ![Bao worked example screenshot 5](img/Bao_5.PNG)
 
-**In step 3** the designation for the facet of differentiation - ‘student’ - has to be entered, together with a unique, identifying lower case label – ‘s’. A toggle identifies whether the subject appears crossed or nested in the particular design. And finally, the number spinner allows the
+In **step 3** the designation for the facet of differentiation - ‘student’ - has to be entered, together with a unique, identifying lower case label – ‘s’. A toggle identifies whether the subject appears crossed or nested in the particular design. And finally, the number spinner allows the
 user to select how many facets of generalization are involved.
 > ![Bao worked example screenshot 6](img/Bao_6.PNG)
+
+In **step 4**, the facets of generalization are entered, including their designation, a label, and whether they are crossed or nested.
+> ![Bao worked example screenshot 7](img/Bao_7.PNG)
+
+In *step 5* the facets have to be arranged in the same order as they appear in the data file. In this case, since ‘Student’ is nested in ‘Group’, the letter ‘s’ must be grabbed and moved down to ‘g’. The asterisk indicating ‘change of line’ stays with ‘s’; otherwise one needs to click on the label where the line changes.
+> ![Bao worked example screenshot 8](img/Bao_8.PNG)
