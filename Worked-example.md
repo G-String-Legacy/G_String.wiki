@@ -18,7 +18,7 @@ Besides providing access to context specific help, the Help menu also leads to b
 > ![Bao worked example screenshot 2](img/Bao_2.PNG)
 
 There are two ways to start a G Analysis. Usually one chooses the ‘Start new’ from the ‘Action’ menu option. In this case all data and control language has to be entered by the user. The control language is entered in response to queries from G_String. Data are typically entered from a spreadsheet. If, however, users have a project in progress, they can select ‘Use Existing’. Thus users can select an existing control file, and step through already completed forms, changing and adding information as required.
-> ![Bao worked example screenshot 3](img/Bao_3.PNG)
+> ![Bao worked example screenshot 4](img/Bao_4.PNG)
 
 **Step 1**, one enters a suitable title for the project as an aid in identifying the data later. For illustration purposes we are using actual data provided by Dr. Bao Quoc Le with his kind permission.
-> ![Bao worked example screenshot 4](img/Bao_4.PNG)
+> ![Bao worked example screenshot 5](img/Bao_5.PNG)
