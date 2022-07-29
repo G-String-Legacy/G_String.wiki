@@ -26,3 +26,7 @@ There are two ways to start a G Analysis. Usually one chooses the ‘Start new�
 Note: None of the lines in this descriptive text field may begin with one of the reserved text field may begin with one of the reserved
 keywords: *GSTUDY*, *COMMENT*, *OPTIONS*, *EFFECT*, *FORMAT*, *ANCHORS*, or *VARIANCES*.
 > ![Bao worked example screenshot 5](img/Bao_5.PNG)
+
+**In step 3** the designation for the facet of differentiation - ‘student’ - has to be entered, together with a unique, identifying lower case label – ‘s’. A toggle identifies whether the subject appears crossed or nested in the particular design. And finally, the number spinner allows the
+user to select how many facets of generalization are involved.
+> ![Bao worked example screenshot 6](img/Bao_6.PNG)
