@@ -14,6 +14,7 @@ All information relevant to the actual operations are shown in the central panel
 The bottom bar enables users to step through the operation. 
 
 Besides providing access to context specific help, the Help menu also leads to background information, the manual for urGenova, as well as some administrative data relating to G_String and urGENOVA.
+> ![Bao worked example screenshot 1](img/Bao_1.PNG)
 
 There are two ways to start a G Analysis. Usually one chooses the ‘Start new’ from the ‘Action’ menu option. In this case all data and control language has to be entered by the user. The control language is entered in response to queries from G_String. Data are typically entered from a spreadsheet. If, however, users have a project in progress, they can select ‘Use Existing’. Thus users can select an existing control file, and step through already completed forms, changing and adding information as required.
 > ![Bao worked example screenshot 4](img/Bao_4.PNG)
