@@ -12,7 +12,7 @@ Use the menu bar at the top of the G_String application window to select the des
 All information relevant to the actual operations are shown in the central panel. Throughout G analysis or data synthesis the user is guided step by step. Context-specific help is available via the Help option on the menu bar.
 
 The bottom bar enables users to step through the operation. 
-![Bao worked example screenshot 1](img/Bao_1.PNG)
+> ![Bao worked example screenshot 1](img/Bao_1.PNG)
 
 Besides providing access to context specific help, the Help menu also leads to background information, the manual for urGenova, as well as some administrative data relating to G_String and urGENOVA.
-![Bao worked example screenshot 2](img/Bao_2.PNG)
+> ![Bao worked example screenshot 2](img/Bao_2.PNG)
