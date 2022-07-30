@@ -40,8 +40,14 @@ In *step 5* the facets have to be arranged in the same order as they appear in t
 Now that the order of facets is correct, corresponding to the order of the data file, and each student’s scores appear on a separate line.
 > ![Bao worked example screenshot 9](img/Bao_9.PNG)
 
-*Step 6* establishes correct nesting by grabbing the corresponding label on the left, and dragging it over to the right, dropping it on the facet it is nested in. This process has to be repeated until the desired nesting order has been set.
+*Step 6* establishes correct nesting by grabbing the corresponding label on the left, and dragging it over to the right, dropping it on the facet it is nested in. This process has to be repeated until the desired nesting order has been set. Once, no more orphan nested facets are left on the left, one can proceed to the next step.
 > ![Bao worked example screenshot 10](img/Bao_10.PNG)
 
-Once, no more orphan nested facets are left on the left, one can proceed to the next step.
+*Step 7* opens the actual data file. The correct formatting of the data file is described in section *‘Data File Format’*.
 > ![Bao worked example screenshot 11](img/Bao_11.PNG)
+
+In this case the first four fields on each line indicate the order index for each facet. They are not used explicitly for the urGenova calculations, therefore we set the spinner to skip the first four fields. Field width can be left at ‘8’.
+> ![Bao worked example screenshot 12](img/Bao_12.PNG)
+
+Now that the relevant data have been selected, one can proceed to the next step.
+> ![Bao worked example screenshot 13](img/Bao_13.PNG)
