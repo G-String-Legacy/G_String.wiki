@@ -49,5 +49,11 @@ Now that the order of facets is correct, corresponding to the order of the data 
 In this case the first four fields on each line indicate the order index for each facet. They are not used explicitly for the urGenova calculations, therefore we set the spinner to skip the first four fields. Field width can be left at ‘8’.
 > ![Bao worked example screenshot 16](img/Bao_16.PNG)
 
-In **step 8** one specifies sample size for all five facets, one after the other. In this example, the study extends over two days (‘d’).
+In **step 8** one specifies sample size for all five facets, one after the other. In this example, the study extends over two days (‘d’):
 > ![Bao worked example screenshot 17](img/Bao_17.PNG)
+
+For each of the two days there are two raters (‘r’):
+> ![Bao worked example screenshot 18](img/Bao_18.PNG)
+
+Each rater sees three groups of students (‘g’) on his day:
+> ![Bao worked example screenshot 19](img/Bao_19.PNG)
