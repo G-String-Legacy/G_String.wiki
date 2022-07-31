@@ -50,4 +50,4 @@ In this case the first four fields on each line indicate the order index for eac
 > ![Bao worked example screenshot 12](img/Bao_12.PNG)
 
 In **step 8** one specifies sample size for all five facets, one after the other. In this example, the study extends over two days (‘d’).
-> ![Bao worked example screenshot 13](img/Bao_13.PNG)
+> ![Bao worked example screenshot 14](img/Bao_14.PNG)
