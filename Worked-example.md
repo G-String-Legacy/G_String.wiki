@@ -57,3 +57,6 @@ For each of the two days there are two raters (‘r’):
 
 Each rater sees three groups of students (‘g’) on his day:
 > ![Bao worked example screenshot 19](img/Bao_19.PNG)
+
+But not every group contains the same number of students. If we add them all up, there are 99 students (‘s’):
+> ![Bao worked example screenshot 20](img/Bao_20.PNG)
