@@ -60,3 +60,6 @@ Each rater sees three groups of students (‘g’) on his day:
 
 But not every group contains the same number of students. If we add them all up, there are 99 students (‘s’):
 > ![Bao worked example screenshot 20](img/Bao_20.PNG)
+
+Every student, finally, has to complete all 40 items (‘i’) in the assigned time. ‘Items’ is crossed with the rest:
+> ![Bao worked example screenshot 21](img/Bao_21.PNG)
