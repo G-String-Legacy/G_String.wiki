@@ -69,8 +69,7 @@ Now we have the option of saving the completed Analysis Control file, to be reus
 
 In **step 9**, we are ready to interpret the results. The screen confirms that urGenova could successfully process the data entered. The
 scrollable window shows the standard urGenova output. It repeats the control input data and shows calculated mean values.
-> ![Bao worked example screenshot 23](img/Bao_23.PNG)
 
 As we scroll down further the output shows a table of the calculated variance components. From here on G_String_L takes over again to calculate the
 generalizability coefficients.
-> ![Bao worked example screenshot 24](img/Bao_24.PNG)
+> ![Bao worked example screenshot 23](img/Bao_23.PNG)
