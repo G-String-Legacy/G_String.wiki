@@ -63,3 +63,10 @@ But not every group contains the same number of students. If we add them all up,
 
 Every student, finally, has to complete all 40 items (‘i’) in the assigned time. ‘Items’ is crossed with the rest:
 > ![Bao worked example screenshot 21](img/Bao_21.PNG)
+
+Now we have the option of saving the completed Analysis Control file, to be reused or modified at a later stage. This can save a lot of time in the future. Just give it a suitable file name, and place it in the directory of choice.
+> ![Bao worked example screenshot 22](img/Bao_22.PNG)
+
+In **step 9**, we are ready to interpret the results. The screen confirms that urGenova could successfully process the data entered. The
+scrollable window shows the standard urGenova output. It repeats the control input data and shows calculated mean values.
+> ![Bao worked example screenshot 23](img/Bao_23.PNG)
