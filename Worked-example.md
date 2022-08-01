@@ -82,4 +82,4 @@ The calculations of the generalizability coefficients are detailed in the output
 To the right of the scrolling window is a calculator for D-Studies. Let’s see what happens, if we double the number of items to 80: the generalizability coefficient rises from 0.64 to 0.78.
 
 Finally it is wise to save the results of the analysis in a text file (File → Save Results).
-> ![Bao worked example screenshot 26](img/Bao_26.PNG)
+> ![Bao worked example screenshot 27](img/Bao_27.PNG)
