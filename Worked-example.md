@@ -73,3 +73,8 @@ scrollable window shows the standard urGenova output. It repeats the control inp
 As we scroll down further the output shows a table of the calculated variance components. From here on G_String_L takes over again to calculate the
 generalizability coefficients.
 > ![Bao worked example screenshot 23](img/Bao_23.PNG)
+
+Finally **step 10**: urGenova arrives at the variance components by statistical estimations. Some of the components can come out negative, which is formally nonsensical for squared quantities. The convention is to set these components to zero for further calculations. The ‘Consistency’ measure indicates the relative sum of all positive components. If ‘Consistency’ falls significantly below 1.0, results should be taken with caution.
+
+The calculations of the generalizability coefficients are detailed in the output. Test results can be considered reliable, if E ρ2 reaches at least 0.8. For high impact exams, a threshold value of 0.9 is desirable.
+> ![Bao worked example screenshot 24](img/Bao_24.PNG)
