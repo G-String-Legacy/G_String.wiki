@@ -79,7 +79,7 @@ Finally **step 10**: urGenova arrives at the variance components by statistical 
 The calculations of the generalizability coefficients are detailed in the output. Test results can be considered reliable, if E ρ2 reaches at least 0.8. For high impact exams, a threshold value of 0.9 is desirable.
 > ![Bao worked example screenshot 24](img/Bao_24.PNG)
 
-To the right of the scrolling window is a calculator for D-Studies. Let’s see what happens, if we double the number of items to 80: the generalizability coefficient rises from 0.64 to 0.78.
+To the right of the scrolling window is a calculator for D-Studies. Let’s see what happens, if we double the number of items to 60: the generalizability coefficient rises from 0.64 to 0.73.
 
 Finally it is wise to save the results of the analysis in a text file (File → Save Results).
 > ![Bao worked example screenshot 26](img/Bao_26.PNG)
