@@ -90,3 +90,6 @@ G_String_L features the ability to construct synthetic data sets based on indivi
 Such synthetic data sets can be fed directly to Analysis. They provide at least two benefits:
 1. Instructors can painlessly construct data sets for students to practice G-analysis skills.
 1. Researchers can try out various research architectures, based on identical subject variances and experimental designs in order to optimize reliability of their potential findings.
+
+Choose Action → ‘Synthesize Data’ in the top menu bar to start the process. In analogy to Analysis, Synthesis can also be invoked based on a previously constructed script by selecting ‘Synthesize Again’.
+> ![Bao worked example screenshot 27](img/Bao_27.PNG)
