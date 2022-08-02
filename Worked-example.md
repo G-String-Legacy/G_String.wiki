@@ -1,8 +1,7 @@
 # Illustrative example
 In the following we run G_String through an actual study, courtesy of Bao Quoc Le, MD, MSc from The Center for Advanced Training in Clinical Simulation (ATCS), University of Medicine and Pharmacy at Ho Chi Minh City, Vietnam.
 
-A class of 99 medical students was divided into 12 groups. Six groups each were tested over two days. On each day 2 instructors rated the students of three
-groups each. Each student had to complete 40 items, each rated on a pass/fail scale.
+A class of 99 medical students was divided into 12 groups. Six groups each were tested over two days. On each day 2 instructors rated the students of three groups each. Each student had to complete 40 items, each rated on a pass/fail scale.
 
 # User Interface: Analysis
 The basic user interface of G_String stays constant during use.
@@ -83,3 +82,11 @@ To the right of the scrolling window is a calculator for D-Studies. Let’s see 
 
 Finally it is wise to save the results of the analysis in a text file (File → Save Results).
 > ![Bao worked example screenshot 26](img/Bao_26.PNG)
+
+
+# User Interface: Synthetic Data Sets
+G_String_L features the ability to construct synthetic data sets based on individual research designs with realistic variance components, using a similar graphical user interface as that provided for the Analysis as described above.
+
+Such synthetic data sets can be fed directly to Analysis. They provide at least two benefits:
+1. Instructors can painlessly construct data sets for students to practice G-analysis skills.
+1. Researchers can try out various research architectures, based on identical subject variances and experimental designs in order to optimize reliability of their potential findings.
