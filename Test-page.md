@@ -4,4 +4,4 @@ For example, you can find 'Bao_28.png' in 'https://github.com/G-String-Legacy/G_
 
 To include them in a markdown document you simply write: \[a title\]\(img/Bao_28.png\), and it looks like this: ![a title](img/Bao_28.png)
 
-![Bao worked example screenshot 33](img/Bao_33.PNG)
+\[Bao worked example screenshot 33\(img/Bao_33.PNG)
