@@ -92,26 +92,26 @@ Such synthetic data sets can be fed directly to Analysis. They provide at least 
 1. Researchers can try out various research architectures, based on identical subject variances and experimental designs in order to optimize reliability of their potential findings.
 
 Choose Action → ‘Synthesize Data’ in the top menu bar to start the process. In analogy to Analysis, Synthesis can also be invoked based on a previously constructed script by selecting ‘Synthesize Again’.
-> ![Bao worked example screenshot 28](img/Bao_28.PNG)
+> ![Bao worked example screenshot 28](img/Bao_28.png)
 
 As in Analysis, the user starts by entering a short verbal description on purpose, context, and design. This can often help later in clarifying some
 issues.
-![Bao worked example screenshot 29](img/Bao_29.PNG)
+> ![Bao worked example screenshot 29](img/Bao_29.png)
 
 The next four steps are identical to the ones in Analysis, and therefore will not be described here.
 
 Since the purpose of ‘Synthesis’ is to generate a data set file, the next step requires us to specify sample sizes for all facets identically to the Analysis. We will skip here the steps after ‘Day’ in our chosen example.
-![Bao worked example screenshot 30](img/Bao_30.PNG)
+> ![Bao worked example screenshot 30](img/Bao_30.png)
 
 After we have finished specifying all the sample sizes, we have to specify the desired score range in integers from the minimum (floor) to maximum value (ceiling), and the expected mean value as decimal value in between. In this example we simply expand the score scale from the Analysis by a factor 10.
-![Bao worked example screenshot 31](img/Bao_31.PNG)
+> ![Bao worked example screenshot 31](img/Bao_31.png)
 
 This is probably the most complex entry form. From the design data you have entered, G_String_L has determined all possible facet combinations and interactions. In this example, there are nine variance components to be specified. Since variances are quadratic forms, we have to multiply the
 original variance components from the results of Analysis by a factor 100.
-![Bao worked example screenshot 32](img/Bao_32.PNG)
+> ![Bao worked example screenshot 32](img/Bao_32.png)
 
 You now have the option of saving the Synthesis control file for reuse in various ‘what if” experiments. You will also have to save the newly generated, synthetic data set. Don’t forget to save the synthetic data!
-![Bao worked example screenshot 32](img/Bao_32.PNG)
+> ![Bao worked example screenshot 32](img/Bao_32.png)
 
 Next G_String_L informs you how the Synthesis went. Remember that this is a Monte-Carlo type operation. The Normal Distribution goes from -∞ to +∞, so some results will be outside the allowed range and have to be constrained. As a consequence the resulting variance components will be somewhat smaller than the input values.
-![Bao worked example screenshot 33](img/Bao_33.PNG)
+> ![Bao worked example screenshot 33](img/Bao_33.png)
